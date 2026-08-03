@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salesforce Developer – Agentforce & Data Cloud | Careers</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f3f4f6;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            padding: 50px 60px;
+        }
+        
+        .company-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #e8ecf1;
+        }
+        
+        .company-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .company-logo i {
+            font-size: 32px;
+            color: #2563eb;
+            background: #dbeafe;
+            padding: 10px;
+            border-radius: 12px;
+        }
+        
+        .company-name {
+            font-size: 22px;
+            font-weight: 700;
+            color: #0a0a1a;
+        }
+        
+        .company-name span { color: #2563eb; }
+        
+        .company-tagline {
+            font-size: 13px;
+            color: #6b7280;
+        }
+        
+        .header .badge {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #2e7d32;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 14px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+        
+        .header h1 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #0a0a1a;
+            margin-bottom: 12px;
+        }
+        
+        .header .subtitle {
+            font-size: 18px;
+            color: #4b5563;
+        }
+        
+        .header .meta-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            margin-top: 16px;
+            padding-top: 16px;
+            border-top: 1px solid #e8ecf1;
+        }
+        
+        .header .meta-info span {
+            font-size: 14px;
+            color: #6b7280;
+        }
+        
+        .header .meta-info i {
+            margin-right: 8px;
+            color: #2563eb;
+        }
+        
+        .experience-tag {
+            background: #dbeafe;
+            color: #1e40af;
+            font-weight: 600;
+            font-size: 13px;
+            padding: 4px 16px;
+            border-radius: 20px;
+        }
+        
+        .section { margin-bottom: 40px; }
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #0a0a1a;
+        }
+        .section-description {
+            color: #4b5563;
+            font-size: 16px;
+        }
+        
+        .bullet-list { list-style: none; padding: 0; }
+        .bullet-list li {
+            padding: 8px 0 8px 28px;
+            position: relative;
+            color: #374151;
+        }
+        .bullet-list li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #2563eb;
+            font-weight: 700;
+            font-size: 18px;
+        }
+        
+        .form-divider {
+            border: none;
+            border-top: 2px solid #e8ecf1;
+            margin: 40px 0 35px 0;
+        }
+        
+        .form-header { margin-bottom: 30px; }
+        .form-header h2 {
+            font-size: 22px;
+            font-weight: 600;
+            color: #0a0a1a;
+        }
+        .required-note {
+            font-size: 14px;
+            color: #6b7280;
+            margin-top: 4px;
+        }
+        .required-note .asterisk { color: #dc2626; font-weight: 700; }
+        
+        .form-group { margin-bottom: 24px; }
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            font-size: 14px;
+            color: #1f2937;
+            margin-bottom: 6px;
+        }
+        .form-group label .required { color: #dc2626; }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            font-size: 15px;
+            background: #f9fafb;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            font-family: inherit;
+            color: #1f2937;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+            background: #ffffff;
+        }
+        
+        .form-group textarea { resize: vertical; min-height: 80px; }
+        
+        .submit-btn {
+            width: 100%;
+            padding: 14px 32px;
+            font-size: 16px;
+            font-weight: 600;
+            color: #ffffff;
+            background: #2563eb;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .submit-btn:hover { background: #1d4ed8; }
+        .submit-btn i { margin-right: 10px; }
+        
+        .helper-text {
+            font-size: 12px;
+            color: #6b7280;
+            margin-top: 6px;
+        }
+        .helper-text i { margin-right: 4px; }
+        
+        .footer {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid #e8ecf1;
+            text-align: center;
+            font-size: 13px;
+            color: #9ca3af;
+        }
+        
+        .powered-by {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 4px;
+        }
+        .powered-by i { color: #2563eb; }
+        
+        @media (max-width: 768px) {
+            .container { padding: 30px 24px; }
+            .header h1 { font-size: 24px; }
+            .company-header { flex-wrap: wrap; gap: 10px; }
+            .company-tagline { width: 100%; }
+        }
+        @media (max-width: 480px) {
+            .container { padding: 20px 16px; }
+            .header h1 { font-size: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- COMPANY HEADER -->
+        <div class="company-header">
+            <div class="company-logo">
+                <i class="fas fa-cloud"></i>
+                <span class="company-name">Salesforce <span>Careers</span></span>
+            </div>
+            <div class="company-tagline">
+                <i class="fas fa-building"></i> Join the #1 CRM
+            </div>
+        </div>
+
+        <!-- JOB HEADER -->
+        <div class="header">
+            <div class="badge"><i class="fas fa-rocket"></i> We're Hiring!</div>
+            <h1>Salesforce Developer – Agentforce & Data Cloud</h1>
+            <p class="subtitle">Join a team that builds modern Salesforce solutions with Apex, Flows, Lightning Web Components, Agentforce, and Data Cloud-powered automations.</p>
+            <div class="meta-info">
+                <span><i class="fas fa-map-marker-alt"></i> Remote / Toronto Hybrid</span>
+                <span><i class="fas fa-clock"></i> Full-time</span>
+                <span class="experience-tag"><i class="fas fa-briefcase"></i> 3+ years Salesforce</span>
+            </div>
+        </div>
+
+        <!-- ABOUT THE ROLE -->
+        <div class="section">
+            <h2 class="section-title">About the Role</h2>
+            <p class="section-description">We are looking for a Salesforce Developer who can translate business requirements into secure, maintainable Salesforce solutions. You will work with admins, architects, and business stakeholders to build automations, integrations, and Lightning experiences.</p>
+        </div>
+
+        <!-- WHAT YOU WILL DO -->
+        <div class="section">
+            <h2 class="section-title">What you will do</h2>
+            <ul class="bullet-list">
+                <li>Develop Apex classes, triggers, Lightning Web Components, and Flow-based automation.</li>
+                <li>Configure Salesforce objects, validation rules, permission sets, and reporting foundations.</li>
+                <li>Support integrations with external systems using <strong>dynamic version</strong>. So now let me show you the demo.</li>
+            </ul>
+        </div>
+
+        <hr class="form-divider">
+
+        <!-- FORM -->
+        <div class="form-header">
+            <h2>Apply for this role</h2>
+            <p class="required-note">Fields marked with <span class="asterisk">*</span> are required.</p>
+        </div>
+
+        <form id="applicationForm" action="YOUR_WEB_TO_LEAD_URL" method="POST">
+
+            <input type="hidden" name="oid" value="YOUR_ORG_ID">
+            <input type="hidden" name="retURL" value="https://your-domain.my.salesforce.com">
+
+            <h3 style="font-size:16px; font-weight:600; color:#1f2937; margin-bottom:16px;">
+                <i class="fas fa-user" style="color:#2563eb;"></i> Candidate details
+            </h3>
+
+            <div class="form-group">
+                <label>First name <span class="required">*</span></label>
+                <input type="text" name="first_name" placeholder="Enter your first name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Last name <span class="required">*</span></label>
+                <input type="text" name="last_name" placeholder="Enter your last name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email <span class="required">*</span></label>
+                <input type="email" name="email" placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-group">
+                <label>Phone <span class="required">*</span></label>
+                <input type="tel" name="phone" placeholder="Enter your phone number" required>
+            </div>
+
+            <div style="margin-top:28px; padding-top:24px; border-top:1px solid #e8ecf1;">
+                <h3 style="font-size:16px; font-weight:600; color:#1f2937; margin-bottom:16px;">
+                    <i class="fas fa-briefcase" style="color:#2563eb;"></i> Experience & Skills
+                </h3>
+
+                <div class="form-group">
+                    <label>Years of Salesforce experience <span class="required">*</span></label>
+                    <input type="number" name="00NXXXXXXXXXXXXXX" placeholder="Enter years of experience" min="0" max="50" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Primary Salesforce skills <span class="required">*</span></label>
+                    <textarea name="00NYYYYYYYYYYYYYY" placeholder="List your primary skills (comma separated)" rows="3" required></textarea>
+                    <div class="helper-text"><i class="fas fa-info-circle"></i> Our scoring engine gives more weight if these keywords appear.</div>
+                </div>
+
+                <div class="form-group">
+                    <label>Position you're applying for <span class="required">*</span></label>
+                    <select name="00NZZZZZZZZZZZZZZ" required>
+                        <option value="">— Select a position —</option>
+                        <option value="Salesforce Marketing Cloud Developer">Salesforce Marketing Cloud Developer</option>
+                        <option value="Salesforce Developer – Agentforce & Data Cloud">Salesforce Developer – Agentforce & Data Cloud</option>
+                        <option value="Data Cloud Architect">Data Cloud Architect</option>
+                        <option value="Salesforce Administrator">Salesforce Administrator</option>
+                    </select>
+                    <div class="helper-text"><i class="fas fa-info-circle"></i> This title is used by the Flow to find the related Position record.</div>
+                </div>
+
+                <div class="form-group">
+                    <label>Current company</label>
+                    <input type="text" name="company" placeholder="Enter your current company">
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                <i class="fas fa-paper-plane"></i> Submit Application
+            </button>
+
+            <p style="text-align:center; font-size:13px; color:#6b7280; margin-top:16px;">
+                <i class="fas fa-lock"></i> Your information is secure and will only be used for recruitment purposes.
+            </p>
+
+        </form>
+
+        <div class="footer">
+            <p><i class="fas fa-code"></i> Built with ❤️ on Salesforce</p>
+            <div class="powered-by"><i class="fas fa-bolt"></i> Powered by Agentforce</div>
+        </div>
+
+    </div>
+
+    <script>
+        document.getElementById('applicationForm').addEventListener('submit', function(e) {
+            const btn = this.querySelector('.submit-btn');
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting...';
+            btn.disabled = true;
+        });
+    </script>
+
+</body>
+</html>
